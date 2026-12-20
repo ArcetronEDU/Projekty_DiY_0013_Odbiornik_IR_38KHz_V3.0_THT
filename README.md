@@ -5,7 +5,7 @@ Pliki są w formacie wektorowym [.svg] i możesz je otworzyć i wydrukować uży
 
 - Projekt Odbiornika sterowania pilotami podczerwieni 38KHz, odbiornik jest używany z Arduino Uno R3
 - Domyślnie wyjście OUT podłączamy do pinu cyfrowego nr. 7
-- Arduino pełni role dekodowanie kodu pilota
+- Arduino pełni funkcje dekodowania kodu pilota
 - Płytka z odbiornikiem IR może działać bez udziału Arduino jako tester działania pilotów na częstotliwość 38KHz
 - Płytka Odbiornika jest zabezpieczona przed odwrotnym podłączeniem polaryzacji ( dioda 1N5818 )
 - Użycie diody zabezpieczającej 1N5818 powoduje niewielki spadek napięcia, do tego celu nie można używać innej diody prostowniczej typu: 1N4007 i podobne . . .
